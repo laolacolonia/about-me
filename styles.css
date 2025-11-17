@@ -1,0 +1,408 @@
+
+
+
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    line-height: 1.5;
+    color: white;
+    background-color: black;
+}
+
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+
+h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    color: black;
+    margin-bottom: 0.5rem;
+     background: linear-gradient(to right, #ff4b1f, #1fddff);
+  -webkit-background-clip: text;  /* Clippt den Hintergrund an den Text */
+   background-clip:text;  
+  -webkit-text-fill-color: transparent; /* Macht den Text selbst durchsichtig */
+}
+
+h2 {
+    font-size: 2rem;
+    font-weight: 600;
+    color: #2c3e50;
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    display: block;
+    text-align: center;
+}
+
+h3 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #34495e;
+    margin-bottom: 0.8rem;
+}
+
+p {
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+
+header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 3rem 0;
+    text-align: center;
+    margin-bottom: 2rem;
+    color: black;
+}
+
+header p {
+    font-size: 1.2rem;
+    opacity: 0.9;
+    color: black;
+
+  background: linear-gradient(to right, #ff4b1f, #1fddff);
+  -webkit-background-clip: text;  /* Clippt den Hintergrund an den Text */
+  background-clip:text;         /* standard property for compatibility */
+  -webkit-text-fill-color: transparent; /* Macht den Text selbst durchsichtig */
+}
+
+
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+    padding: 1rem 0;
+}
+
+nav li {
+    display: inline;
+}
+
+nav a {
+    color: black;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    transform: translateY(-2px);
+}
+
+/* ==================== */
+/* MAIN & SECTIONS      */
+/* ==================== */
+
+main {
+    background-color: black;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+section {
+    margin-bottom: 3rem;
+    padding: 2rem 0;
+}
+
+section h2 {
+    text-align: center ;
+    color: black;
+         background: linear-gradient(to right, #ff4b1f, #1fddff);
+  -webkit-background-clip: text;  /* Clippt den Hintergrund an den Text */
+   background-clip:text;  
+  -webkit-text-fill-color: transparent; /* Macht den Text selbst durchsichtig */
+}
+
+.unterpunkte {
+    text-align: center;
+}
+
+#skills{
+    display: flex;
+    gap: 3rem;              /* Abstand zwischen Spalten */
+    justify-content: center;
+    align-itmes: flex-start;
+    flex-wrap: wrap;        /* Auf Mobile untereinander */
+}
+
+#skills article {
+    flex: 1;
+    min-width: 250px;
+    max-width: 400px;
+}
+
+#skills h2.unterpunkte {
+  width: 100%;                 /* nimmt gesamte Breite ein */
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+#skills h3 {
+    text-align: center;
+}
+
+#skills li {
+    text-align: center;
+}
+
+#projects{
+    display: flex;
+    gap: 3rem;              /* Abstand zwischen Spalten */
+    justify-content: center;
+    align-itmes: flex-start;
+    flex-wrap: wrap; 
+}
+
+#projects h2.unterpunkte {
+  width: 100%;                 /* nimmt gesamte Breite ein */
+  text-align: center;
+  margin-bottom: 1.5rem;
+}   
+
+
+#hero p {
+    text-align: center; 
+}
+
+
+
+
+/* ==================== */
+/* IMAGES               */
+/* ==================== */
+
+img {
+    max-width: 200px;
+    border-radius: 50%;
+    display: block;
+    margin: 2rem auto;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+/* ==================== */
+/* LISTS                */
+/* ==================== */
+
+ul {
+    list-style-position: inside;
+    padding-left: 1rem;
+}
+
+li {
+    margin-bottom: 0.5rem;
+    padding-left: 0.5rem;
+}
+
+/* Wenn du Listen ohne Bullets willst in bestimmten Sections */
+section ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+section li {
+    padding: 0.8rem;
+    margin-bottom: 0.8rem;
+    background-color: black;
+    border-radius: 5px;
+    transition: transform 0.2s ease;
+}
+
+section li:hover {
+    transform: translateX(5px);
+    background-color: #e3f2fd;
+    color: black;
+}
+
+section h2 {
+    text-align: center ;    
+}
+
+/* ==================== */
+/* ARTICLES             */
+/* ==================== */
+
+article {
+    background-color: black;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    border-radius: 8px;
+}
+
+article h3 {
+    color: #e74c3c;
+}
+
+/* ==================== */
+/* FORMS                */
+/* ==================== */
+
+form {
+    background-color: black;
+    padding: 2rem;
+    border-radius: 10px;
+    max-width: 600px;
+    margin: 0 auto;
+    display: grid;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+   color: black;
+         background: linear-gradient(to right, #f4b1ff, #1fddff);
+  -webkit-background-clip: text;  /* Clippt den Hintergrund an den Text */
+   background-clip:text;  
+  -webkit-text-fill-color: transparent; /* Macht den Text selbst durchsichtig */
+  text-align: center;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 0.8rem;
+    margin-bottom: 1rem;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-family: inherit;
+    transition: border-color 0.3s ease;
+}
+
+
+
+button {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: black;
+    padding: 1rem 2rem;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    align-self: center;
+    margin-right: auto;
+    margin-left:auto; 
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+    color: white;
+}
+
+/* ==================== */
+/* FOOTER               */
+/* ==================== */
+
+footer {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    text-align: center;
+    padding: 2rem;
+    margin-top: 3rem;
+    border-radius: 10px;
+}
+
+footer h3{
+    color: black;
+         background: linear-gradient(to right, #ff4b1f, #1fddff);
+  -webkit-background-clip: text;  /* Clippt den Hintergrund an den Text */
+   background-clip:text;  
+  -webkit-text-fill-color: transparent; /* Macht den Text selbst durchsichtig */
+  text-align:center;
+}
+
+footer p {
+    margin-bottom: 1rem;
+}
+
+footer ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    padding: 0;
+}
+
+footer li {
+    display: inline;
+    background: none;
+    border: none;
+    padding: 0;
+    margin: 0;
+}
+
+footer a {
+    color: black;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+footer a:hover {
+    color: #3498db;
+}
+
+/* ==================== */
+/* LINKS                */
+/* ==================== */
+
+a {
+    color: #3498db;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+    
+}
+
+a:hover {
+    color: #c21fbd;
+    text-decoration: none;
+}
+
+/* ==================== */
+/* RESPONSIVE           */
+/* ==================== */
+
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2rem;
+    }
+    
+    h2 {
+        font-size: 1.5rem;
+    }
+    
+    nav ul {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    
+    main {
+        padding: 1rem;
+    }
+}
